@@ -1,19 +1,19 @@
 {
   "chainId": 56,
-  "snapshotTime": "2026-12-17T05:10:09.771Z",
+  "snapshotTime": "2026-12-17T17:49:28.487Z",
   "funnel": {
-    "fetched": 2770,
-    "upstreamTotal": 395288,
-    "deduped": 1142,
-    "selected": 239,
-    "registryTotal": 395288,
-    "declarers": 130,
-    "endpointsRecovered": 130,
+    "fetched": 2773,
+    "upstreamTotal": 395611,
+    "deduped": 1153,
+    "selected": 240,
+    "registryTotal": 395611,
+    "declarers": 131,
+    "endpointsRecovered": 131,
     "seededApplied": 0
   },
   "counts": {
     "rebalancing": 60,
-    "grid-trading": 29,
+    "grid-trading": 30,
     "yield": 60,
     "health-factor": 60,
     "general": 30
