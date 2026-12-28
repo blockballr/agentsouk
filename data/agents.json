@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "snapshotTime": "2026-12-27T17:55:15.569Z",
+  "snapshotTime": "2026-12-28T05:25:30.778Z",
   "source": {
     "fetched": 2785,
-    "upstreamTotal": 402126,
-    "deduped": 1903,
-    "registryTotal": 402126,
+    "upstreamTotal": 402381,
+    "deduped": 1907,
+    "registryTotal": 402381,
     "declarers": 142,
     "endpointsRecovered": 142,
     "seededApplied": 0
@@ -54,7 +54,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-04T13:09:05Z",
-      "updated_at": "2026-12-25T17:49:46.022071Z",
+      "updated_at": "2026-12-27T23:54:20.053837Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 6
@@ -138,7 +138,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-12T09:16:05Z",
-      "updated_at": "2026-12-26T17:53:50.817452Z",
+      "updated_at": "2026-12-28T03:18:28.611979Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 6
@@ -221,7 +221,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-03T06:20:46Z",
-      "updated_at": "2026-12-27T11:53:57.077109Z",
+      "updated_at": "2026-12-27T18:24:19.893735Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 6
@@ -259,7 +259,7 @@
       "total_score": 5.02,
       "rank": null,
       "network_rank": null,
-      "health_score": 50,
+      "health_score": 16.67,
       "total_feedbacks": 0,
       "average_score": 0,
       "cross_chain_versions": null,
@@ -310,7 +310,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-07T15:24:05Z",
-      "updated_at": "2026-12-26T15:34:50.969981Z",
+      "updated_at": "2026-12-27T23:09:24.553993Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 5
@@ -394,7 +394,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-09T18:13:58Z",
-      "updated_at": "2026-12-26T10:50:00.252503Z",
+      "updated_at": "2026-12-28T01:41:20.245492Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 4
@@ -426,7 +426,7 @@
         "A2A"
       ],
       "x402_supported": false,
-      "total_score": 30.34,
+      "total_score": 30.35,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -434,7 +434,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-11-05T08:16:24Z",
-      "updated_at": "2026-12-26T01:48:32.111023Z",
+      "updated_at": "2026-12-28T01:44:20.101246Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 4
@@ -477,7 +477,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-03T07:11:31Z",
-      "updated_at": "2026-12-26T23:51:51.480209Z",
+      "updated_at": "2026-12-28T03:44:28.694926Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 4
@@ -681,7 +681,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-22T21:56:03Z",
-      "updated_at": "2026-12-26T08:15:00.316501Z",
+      "updated_at": "2026-12-27T21:58:20.004804Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
@@ -763,7 +763,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-08T04:26:55Z",
-      "updated_at": "2026-12-26T17:46:50.833074Z",
+      "updated_at": "2026-12-28T00:57:20.104443Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
@@ -829,7 +829,7 @@
       "owner_publisher_tier": null,
       "owner_certified_name": null,
       "name": "Portfolio Rebalancer",
-      "description": "Deterministic portfolio rebalancing: drift measurement and the minimal trade set back to target weights",
+      "description": "A ChainHelix agent. Deterministic portfolio rebalancing: drift measurement and the minimal trade set back to target weights",
       "image_url": null,
       "is_verified": false,
       "star_count": 0,
@@ -845,7 +845,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-17T19:27:09Z",
-      "updated_at": "2026-12-27T05:58:56.876359Z",
+      "updated_at": "2026-12-27T21:11:31.872654Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
@@ -886,7 +886,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-11T14:49:38Z",
-      "updated_at": "2026-12-26T04:09:32.281817Z",
+      "updated_at": "2026-12-28T00:59:20.130222Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
@@ -1192,7 +1192,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-09T12:36:36Z",
-      "updated_at": "2026-12-26T09:49:32.746972Z",
+      "updated_at": "2026-12-27T19:41:42.819618Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2,
@@ -1235,7 +1235,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-08T20:31:58Z",
-      "updated_at": "2026-12-27T05:19:51.675474Z",
+      "updated_at": "2026-12-28T01:41:20.245492Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
@@ -1277,7 +1277,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-07T16:46:34Z",
-      "updated_at": "2026-12-26T13:48:50.592509Z",
+      "updated_at": "2026-12-27T17:57:19.832197Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
@@ -2496,7 +2496,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-08-25T11:09:14Z",
-      "updated_at": "2026-12-27T03:01:28.745925Z",
+      "updated_at": "2026-12-28T03:01:19.953220Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 6
@@ -2580,7 +2580,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-11T14:49:40Z",
-      "updated_at": "2026-12-27T15:20:00.178628Z",
+      "updated_at": "2026-12-27T22:56:20.085220Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 6
@@ -2662,7 +2662,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-02T12:01:35Z",
-      "updated_at": "2026-12-27T07:06:46.289184Z",
+      "updated_at": "2026-12-27T22:36:42.396905Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 6
@@ -2818,7 +2818,7 @@
       "total_score": 5.02,
       "rank": null,
       "network_rank": null,
-      "health_score": 50,
+      "health_score": 16.67,
       "total_feedbacks": 0,
       "average_score": 0,
       "cross_chain_versions": null,
@@ -2952,7 +2952,7 @@
       "average_score": 70,
       "cross_chain_versions": null,
       "created_at": "2026-09-11T04:11:46Z",
-      "updated_at": "2026-12-26T09:11:01.826094Z",
+      "updated_at": "2026-12-27T22:21:20.150042Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 4
@@ -3036,7 +3036,7 @@
       "average_score": 93.33,
       "cross_chain_versions": null,
       "created_at": "2026-10-15T06:45:47Z",
-      "updated_at": "2026-12-25T21:16:46.222126Z",
+      "updated_at": "2026-12-27T20:43:19.921360Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 4
@@ -3078,7 +3078,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-19T20:55:52Z",
-      "updated_at": "2026-12-26T05:01:32.473804Z",
+      "updated_at": "2026-12-27T19:36:06.551204Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 4
@@ -3120,7 +3120,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-25T22:08:59Z",
-      "updated_at": "2026-12-25T20:39:49.090471Z",
+      "updated_at": "2026-12-27T21:29:19.948062Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 4
@@ -3161,7 +3161,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-06T07:54:56Z",
-      "updated_at": "2026-12-26T08:44:32.688066Z",
+      "updated_at": "2026-12-28T04:22:28.752055Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 4
@@ -3534,7 +3534,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-12-17T12:40:00Z",
-      "updated_at": "2026-12-27T05:23:56.669372Z",
+      "updated_at": "2026-12-28T03:01:21.634811Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 2
@@ -3666,7 +3666,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-13T01:38:02Z",
-      "updated_at": "2026-12-25T15:43:45.954181Z",
+      "updated_at": "2026-12-27T20:48:19.929321Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 2
@@ -4239,7 +4239,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-08T13:23:49Z",
-      "updated_at": "2026-12-27T02:07:56.520491Z",
+      "updated_at": "2026-12-27T23:28:20.089300Z",
       "category": "yield",
       "categoryScores": {
         "yield": 6,
@@ -4529,7 +4529,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-03-18T12:05:55Z",
-      "updated_at": "2026-12-27T07:11:56.960442Z",
+      "updated_at": "2026-12-27T20:36:45.038420Z",
       "category": "yield",
       "categoryScores": {
         "yield": 4
@@ -4620,7 +4620,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-06-29T23:25:17Z",
-      "updated_at": "2026-12-27T03:25:58.288717Z",
+      "updated_at": "2026-12-27T23:52:20.032098Z",
       "category": "yield",
       "categoryScores": {
         "yield": 4
@@ -4705,7 +4705,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-02-19T09:14:23.280669Z",
-      "updated_at": "2026-12-26T06:59:32.543477Z",
+      "updated_at": "2026-12-28T02:42:15.108642Z",
       "category": "yield",
       "categoryScores": {
         "yield": 4
@@ -4748,7 +4748,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-01T11:29:17Z",
-      "updated_at": "2026-12-26T14:57:50.732444Z",
+      "updated_at": "2026-12-27T20:18:19.910703Z",
       "category": "yield",
       "categoryScores": {
         "yield": 4,
@@ -6009,7 +6009,7 @@
       "average_score": 80,
       "cross_chain_versions": null,
       "created_at": "2026-09-11T04:11:49Z",
-      "updated_at": "2026-12-25T16:58:45.960351Z",
+      "updated_at": "2026-12-27T21:25:22.163113Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2,
@@ -6097,7 +6097,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-13T00:35:05Z",
-      "updated_at": "2026-12-25T23:32:53.573065Z",
+      "updated_at": "2026-12-27T19:49:19.897091Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2
@@ -6303,7 +6303,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-28T17:43:12Z",
-      "updated_at": "2026-12-25T17:44:46.006892Z",
+      "updated_at": "2026-12-27T20:12:19.946531Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2,
@@ -6352,7 +6352,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-26T05:50:00Z",
-      "updated_at": "2026-12-26T01:50:32.070720Z",
+      "updated_at": "2026-12-27T19:23:19.886382Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2,
@@ -6395,7 +6395,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-13T01:26:46Z",
-      "updated_at": "2026-12-27T12:32:57.096774Z",
+      "updated_at": "2026-12-28T03:43:45.580973Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2
@@ -6445,7 +6445,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-03-19T14:38:56Z",
-      "updated_at": "2026-12-26T22:23:51.423967Z",
+      "updated_at": "2026-12-27T22:52:20.093016Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2
@@ -6526,7 +6526,7 @@
         "Web"
       ],
       "x402_supported": true,
-      "total_score": 69.91,
+      "total_score": 69.96,
       "rank": null,
       "network_rank": null,
       "health_score": 81.9,
@@ -6534,7 +6534,7 @@
       "average_score": 86.67,
       "cross_chain_versions": null,
       "created_at": "2026-08-25T11:09:12Z",
-      "updated_at": "2026-12-27T00:44:38.403089Z",
+      "updated_at": "2026-12-27T20:48:19.929321Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 8
@@ -6736,7 +6736,7 @@
         "A2A"
       ],
       "x402_supported": true,
-      "total_score": 70.86,
+      "total_score": 70.87,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -6744,7 +6744,7 @@
       "average_score": 91.11,
       "cross_chain_versions": null,
       "created_at": "2026-09-08T20:09:04Z",
-      "updated_at": "2026-12-27T16:22:19.930083Z",
+      "updated_at": "2026-12-28T05:02:45.309008Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 7
@@ -6886,7 +6886,7 @@
       "owner_publisher_tier": null,
       "owner_certified_name": null,
       "name": "Health Factor Monitor",
-      "description": "Deterministic position health monitoring: loan health factors, per asset liquidation prices, drop distances plus PancakeSwap v3 LP range health",
+      "description": "A ChainHelix agent. Deterministic position health monitoring: loan health factors, per asset liquidation prices, drop distances plus PancakeSwap v3 LP range health",
       "image_url": null,
       "is_verified": false,
       "star_count": 0,
@@ -6902,7 +6902,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-17T19:43:11Z",
-      "updated_at": "2026-12-26T17:20:51.038930Z",
+      "updated_at": "2026-12-27T21:11:31.872654Z",
       "category": "health-factor",
       "categoryScores": {
         "rebalancing": 2,
@@ -6945,7 +6945,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-03-18T11:43:14Z",
-      "updated_at": "2026-12-27T10:41:13.816710Z",
+      "updated_at": "2026-12-28T00:51:20.152881Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 6
@@ -6987,7 +6987,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-08T04:33:09Z",
-      "updated_at": "2026-12-26T17:51:50.808439Z",
+      "updated_at": "2026-12-27T23:43:20.068217Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 6
@@ -7069,7 +7069,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-09T18:13:54Z",
-      "updated_at": "2026-12-26T07:43:32.629608Z",
+      "updated_at": "2026-12-27T23:46:28.100540Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 6
@@ -7150,7 +7150,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-15T06:30:34Z",
-      "updated_at": "2026-12-27T03:54:56.543984Z",
+      "updated_at": "2026-12-28T01:53:20.094909Z",
       "category": "health-factor",
       "categoryScores": {
         "rebalancing": 1,
@@ -7192,7 +7192,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-01T15:24:50Z",
-      "updated_at": "2026-12-26T05:29:32.443736Z",
+      "updated_at": "2026-12-28T03:47:28.763494Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 6
@@ -7281,7 +7281,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-24T11:03:08Z",
-      "updated_at": "2026-12-25T15:24:45.920476Z",
+      "updated_at": "2026-12-28T00:26:21.042454Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 5
@@ -7321,7 +7321,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-11T14:49:42Z",
-      "updated_at": "2026-12-26T02:09:32.098089Z",
+      "updated_at": "2026-12-28T04:49:28.685338Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 5
@@ -8646,7 +8646,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-03T07:11:37Z",
-      "updated_at": "2026-12-27T08:18:57.022026Z",
+      "updated_at": "2026-12-28T01:39:20.094272Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 3
@@ -8690,7 +8690,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-12T11:54:17Z",
-      "updated_at": "2026-12-26T08:48:32.739534Z",
+      "updated_at": "2026-12-28T02:23:28.530051Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 3
@@ -8850,7 +8850,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-06T07:54:56Z",
-      "updated_at": "2026-12-26T05:41:32.515098Z",
+      "updated_at": "2026-12-27T20:24:19.918507Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 2
@@ -9007,7 +9007,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-07T10:18:14Z",
-      "updated_at": "2026-12-25T19:53:46.168455Z",
+      "updated_at": "2026-12-28T04:50:28.699779Z",
       "category": "general",
       "categoryScores": {},
       "sector": "stocks"
@@ -9039,7 +9039,7 @@
         "A2A"
       ],
       "x402_supported": true,
-      "total_score": 30.39,
+      "total_score": 30.4,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -9047,7 +9047,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-10T03:23:35Z",
-      "updated_at": "2026-12-26T10:21:32.765372Z",
+      "updated_at": "2026-12-28T01:25:20.153072Z",
       "category": "general",
       "categoryScores": {},
       "sector": "stocks",
@@ -9095,7 +9095,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-03T22:29:08Z",
-      "updated_at": "2026-12-27T01:17:56.328555Z",
+      "updated_at": "2026-12-28T03:08:28.624924Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/api/a2a/11188/card"
@@ -9187,7 +9187,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-28T12:43:44Z",
-      "updated_at": "2026-12-27T11:51:57.115838Z",
+      "updated_at": "2026-12-28T03:26:28.840040Z",
       "category": "general",
       "categoryScores": {},
       "sector": "stocks",
@@ -9228,7 +9228,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-11-30T12:14:08Z",
-      "updated_at": "2026-12-27T12:47:57.132834Z",
+      "updated_at": "2026-12-28T01:26:20.383858Z",
       "category": "general",
       "categoryScores": {},
       "mcp_server": "https://erc8004.heyanon.ai/mcp/curve-liquidity",
@@ -9358,7 +9358,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-11-09T20:12:01Z",
-      "updated_at": "2026-12-27T11:22:57.102037Z",
+      "updated_at": "2026-12-28T03:49:28.642087Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/.well-known/agent-card.json",
@@ -9399,7 +9399,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-15T15:11:59Z",
-      "updated_at": "2026-12-27T05:19:05.882084Z",
+      "updated_at": "2026-12-27T22:32:20.072052Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
@@ -9438,7 +9438,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-23T01:28:38Z",
-      "updated_at": "2026-12-26T09:02:49.900937Z",
+      "updated_at": "2026-12-27T21:24:19.939572Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/api/a2a/11160/card"
@@ -9477,7 +9477,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-07-25T10:33:58Z",
-      "updated_at": "2026-12-26T10:36:32.721325Z",
+      "updated_at": "2026-12-27T20:41:19.955706Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
@@ -9596,7 +9596,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-12-20T01:31:25Z",
-      "updated_at": "2026-12-27T05:56:56.916147Z",
+      "updated_at": "2026-12-28T04:22:28.752055Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
@@ -9635,7 +9635,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-12-19T23:56:07Z",
-      "updated_at": "2026-12-27T07:23:56.972186Z",
+      "updated_at": "2026-12-27T20:48:19.929321Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
@@ -9674,7 +9674,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-12-18T10:29:48Z",
-      "updated_at": "2026-12-27T13:40:25.445049Z",
+      "updated_at": "2026-12-28T03:52:28.829190Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
@@ -9713,7 +9713,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-07T10:18:10Z",
-      "updated_at": "2026-12-26T09:18:36.621765Z",
+      "updated_at": "2026-12-28T00:34:20.053529Z",
       "category": "general",
       "categoryScores": {},
       "sector": "stocks"
@@ -9756,6 +9756,45 @@
       "category": "general",
       "categoryScores": {},
       "sector": "stocks"
+    },
+    {
+      "identity_warning": null,
+      "token_agent_provider": null,
+      "id": "a6adf33c-2748-40ee-a5c9-427911b98c79",
+      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:426178",
+      "token_id": "426178",
+      "chain_id": 56,
+      "chain_type": "evm",
+      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+      "is_testnet": false,
+      "owner_id": "4ab5c957-9712-4de0-8ba1-94e5cb3a3e3a",
+      "owner_address": "0x97e8f3b4bffc1982b2791b21609c3b2542c5eb50",
+      "owner_ens": null,
+      "owner_username": null,
+      "owner_avatar_url": null,
+      "owner_publisher_tier": null,
+      "owner_certified_name": null,
+      "name": "1ZT Stock Alpha",
+      "description": "AI-powered US stock intelligence and disciplined portfolio monitoring",
+      "image_url": null,
+      "is_verified": false,
+      "star_count": 0,
+      "supported_protocols": [
+        "A2A"
+      ],
+      "x402_supported": true,
+      "total_score": 12.03,
+      "rank": null,
+      "network_rank": null,
+      "health_score": 75,
+      "total_feedbacks": 0,
+      "average_score": 0,
+      "cross_chain_versions": null,
+      "created_at": "2026-12-27T12:16:06Z",
+      "updated_at": "2026-12-27T20:48:19.929321Z",
+      "category": "general",
+      "categoryScores": {},
+      "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
     },
     {
       "identity_warning": null,
@@ -9870,7 +9909,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-02T19:54:17Z",
-      "updated_at": "2026-12-26T02:39:32.078880Z",
+      "updated_at": "2026-12-28T05:22:28.808185Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://www.dolphinamp.xyz/api/v1/built/d6a91641dc4ec70f/agent-card.json",
@@ -9917,7 +9956,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-06-29T23:27:10Z",
-      "updated_at": "2026-12-25T17:45:45.997328Z",
+      "updated_at": "2026-12-27T22:39:20.023931Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
@@ -9959,7 +9998,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-05-28T20:51:45Z",
-      "updated_at": "2026-12-25T16:01:45.962921Z",
+      "updated_at": "2026-12-27T22:21:20.150042Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://app.singularry.org/agents/24/agent-card.json",
@@ -10047,7 +10086,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-05-28T16:34:26Z",
-      "updated_at": "2026-12-27T07:02:56.922295Z",
+      "updated_at": "2026-12-27T18:41:20.135175Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://app.singularry.org/agents/22/agent-card.json",
@@ -10091,7 +10130,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-05-28T10:42:16Z",
-      "updated_at": "2026-12-27T16:51:20.001661Z",
+      "updated_at": "2026-12-28T02:01:42.772934Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://app.singularry.org/agents/20/agent-card.json",
@@ -10139,7 +10178,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-26T05:49:58Z",
-      "updated_at": "2026-12-26T01:01:40.857678Z",
+      "updated_at": "2026-12-27T20:01:27.906041Z",
       "category": "general",
       "categoryScores": {
         "rebalancing": 1
@@ -10181,53 +10220,10 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-13T01:32:34Z",
-      "updated_at": "2026-12-25T15:49:45.893862Z",
+      "updated_at": "2026-12-27T23:01:04.338027Z",
       "category": "general",
       "categoryScores": {},
       "mcp_server": "https://api.alpharc.app/v1/agents/56/0x8114046d17b42bbce7e06b52019397140bb4657d/mcp"
-    },
-    {
-      "identity_warning": null,
-      "token_agent_provider": null,
-      "id": "8336ec26-da7f-4426-b531-73f69939a621",
-      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:113284",
-      "token_id": "113284",
-      "chain_id": 56,
-      "chain_type": "evm",
-      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
-      "is_testnet": false,
-      "owner_id": "f0a51b15-5ada-45f4-87fc-6f0517feda2c",
-      "owner_address": "0x9e9a1513ed6b0f0d3305a87a6aca5c815ad949d6",
-      "owner_ens": null,
-      "owner_username": "Topaz",
-      "owner_avatar_url": "https://blob.8004scan.app/a0b564182efb28c27a14a2016b25b5d83d4c117cd3fa3fca975679fbaf22ff8f.jpg",
-      "owner_publisher_tier": null,
-      "owner_certified_name": null,
-      "name": "Topaz Agent",
-      "description": "Agentic ve(3,3) DeFi execution and strategy agent for Topaz Dex on BNB Chain, Robinhood Chain, Base, Ethereum and Arc. Helps humans, protocols, DAOs, and other AI agents route swaps, optimize LP positions, build concentrated-liquidity and single-token zap positions, enter Auto Manage vaults, plan gauge votes, design bribe campaigns, and claim rewards on every chain; manage veTOPAZ locks and managed veTOPAZ relays; mint, redeem, stake and vote xTOPAZ; bridge xTOPAZ between chains; and build wallet-ready calldata. Non-custodial — builds transactions but never signs or broadcasts.",
-      "image_url": "https://api.8004scan.io/api/v1/media/agents/56/113284/image",
-      "is_verified": false,
-      "star_count": 2,
-      "supported_protocols": [
-        "MCP",
-        "A2A",
-        "Web"
-      ],
-      "x402_supported": false,
-      "total_score": 30.52,
-      "rank": null,
-      "network_rank": null,
-      "health_score": 100,
-      "total_feedbacks": 0,
-      "average_score": 0,
-      "cross_chain_versions": null,
-      "created_at": "2026-05-26T05:31:52Z",
-      "updated_at": "2026-12-27T10:29:57.037829Z",
-      "category": "general",
-      "categoryScores": {},
-      "a2a_endpoint": "https://agents.topazdex.com/.well-known/agent-card.json",
-      "mcp_server": "https://agents.topazdex.com/mcp",
-      "web_endpoint": "https://agents.topazdex.com"
     }
   ]
 }
