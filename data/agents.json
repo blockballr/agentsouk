@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "snapshotTime": "2026-12-29T06:29:25.671Z",
+  "snapshotTime": "2026-12-29T19:45:58.231Z",
   "source": {
-    "fetched": 2784,
-    "upstreamTotal": 402966,
-    "deduped": 1908,
-    "registryTotal": 402966,
+    "fetched": 2785,
+    "upstreamTotal": 403287,
+    "deduped": 1913,
+    "registryTotal": 403287,
     "declarers": 141,
-    "endpointsRecovered": 141,
+    "endpointsRecovered": 124,
     "seededApplied": 0
   },
   "counts": {
@@ -138,7 +138,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-12T09:16:05Z",
-      "updated_at": "2026-12-28T03:18:28.611979Z",
+      "updated_at": "2026-12-29T10:09:41.307482Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 6
@@ -180,7 +180,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-01T08:44:01Z",
-      "updated_at": "2026-12-27T16:17:19.817440Z",
+      "updated_at": "2026-12-29T17:54:13.468499Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 6
@@ -231,6 +231,51 @@
     {
       "identity_warning": null,
       "token_agent_provider": null,
+      "id": "60c024b4-e2b4-407a-bba6-e9deb448d780",
+      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:338475",
+      "token_id": "338475",
+      "chain_id": 56,
+      "chain_type": "evm",
+      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+      "is_testnet": false,
+      "owner_id": "5de60f4a-5966-4294-a4c0-17f47628de09",
+      "owner_address": "0x38c6fc4a5525b37f9545423a7132157f69ce08da",
+      "owner_ens": null,
+      "owner_username": null,
+      "owner_avatar_url": null,
+      "owner_publisher_tier": null,
+      "owner_certified_name": null,
+      "name": "PancakeSwap v3 Range Keeper",
+      "description": "Watches a PancakeSwap v3 liquidity position, decides whether its range still earns, and resets it when it does not. There is no atomic rebalance on v3: closing and reopening a position is decreaseLiquidity → collect → burn → mint, plus a sw",
+      "image_url": null,
+      "is_verified": false,
+      "star_count": 0,
+      "supported_protocols": [
+        "MCP",
+        "A2A",
+        "Web"
+      ],
+      "x402_supported": true,
+      "total_score": 30.41,
+      "rank": null,
+      "network_rank": null,
+      "health_score": 100,
+      "total_feedbacks": 0,
+      "average_score": 0,
+      "cross_chain_versions": null,
+      "created_at": "2026-09-07T15:24:05Z",
+      "updated_at": "2026-12-29T18:41:20.956772Z",
+      "category": "rebalancing",
+      "categoryScores": {
+        "rebalancing": 5
+      },
+      "a2a_endpoint": "https://hallmark-agents.vercel.app/a2a/rebalancer",
+      "mcp_server": "https://hallmark-agents.vercel.app/mcp/rebalancer",
+      "web_endpoint": "https://hallmark-market.vercel.app"
+    },
+    {
+      "identity_warning": null,
+      "token_agent_provider": null,
       "id": "ea77d5c6-1310-40ee-b5ed-2621335fd118",
       "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:324818",
       "token_id": "324818",
@@ -273,51 +318,6 @@
       "a2a_endpoint": "https://rangereset-deliverables-899042279537.s3.us-east-1.amazonaws.com/.well-known/agent-card.json",
       "mcp_server": "https://bedrock-agentcore.us-east-1.amazonaws.com/runtimes/arn%3Aaws%3Abedrock-agentcore%3Aus-east-1%3A899042279537%3Aruntime%2Frangereset-ozY66A9He2/invocations?qualifier=DEFAULT",
       "web_endpoint": "https://rangereset-deliverables-899042279537.s3.us-east-1.amazonaws.com/status.json"
-    },
-    {
-      "identity_warning": null,
-      "token_agent_provider": null,
-      "id": "60c024b4-e2b4-407a-bba6-e9deb448d780",
-      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:338475",
-      "token_id": "338475",
-      "chain_id": 56,
-      "chain_type": "evm",
-      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
-      "is_testnet": false,
-      "owner_id": "5de60f4a-5966-4294-a4c0-17f47628de09",
-      "owner_address": "0x38c6fc4a5525b37f9545423a7132157f69ce08da",
-      "owner_ens": null,
-      "owner_username": null,
-      "owner_avatar_url": null,
-      "owner_publisher_tier": null,
-      "owner_certified_name": null,
-      "name": "PancakeSwap v3 Range Keeper",
-      "description": "Watches a PancakeSwap v3 liquidity position, decides whether its range still earns, and resets it when it does not. There is no atomic rebalance on v3: closing and reopening a position is decreaseLiquidity → collect → burn → mint, plus a sw",
-      "image_url": null,
-      "is_verified": false,
-      "star_count": 0,
-      "supported_protocols": [
-        "MCP",
-        "A2A",
-        "Web"
-      ],
-      "x402_supported": true,
-      "total_score": 5.01,
-      "rank": null,
-      "network_rank": null,
-      "health_score": 33.33,
-      "total_feedbacks": 0,
-      "average_score": 0,
-      "cross_chain_versions": null,
-      "created_at": "2026-09-07T15:24:05Z",
-      "updated_at": "2026-12-28T17:19:21.700516Z",
-      "category": "rebalancing",
-      "categoryScores": {
-        "rebalancing": 5
-      },
-      "a2a_endpoint": "https://hallmark-agents.vercel.app/a2a/rebalancer",
-      "mcp_server": "https://hallmark-agents.vercel.app/mcp/rebalancer",
-      "web_endpoint": "https://hallmark-market.vercel.app"
     },
     {
       "identity_warning": null,
@@ -732,47 +732,6 @@
     {
       "identity_warning": null,
       "token_agent_provider": null,
-      "id": "184b0a52-8db5-403c-bac8-fd39e7396924",
-      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:340502",
-      "token_id": "340502",
-      "chain_id": 56,
-      "chain_type": "evm",
-      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
-      "is_testnet": false,
-      "owner_id": "ffc52bd4-c701-4663-a6fd-9736a8c0a5a7",
-      "owner_address": "0x75a0c2d1df51c07982de3ff031e5232518676b19",
-      "owner_ens": null,
-      "owner_username": null,
-      "owner_avatar_url": null,
-      "owner_publisher_tier": null,
-      "owner_certified_name": null,
-      "name": "Hevo Rebalance",
-      "description": "Portfolio rebalancing analysis agent on BNB Smart Chain",
-      "image_url": null,
-      "is_verified": false,
-      "star_count": 0,
-      "supported_protocols": [
-        "A2A"
-      ],
-      "x402_supported": true,
-      "total_score": 30.43,
-      "rank": null,
-      "network_rank": null,
-      "health_score": 75,
-      "total_feedbacks": 0,
-      "average_score": 0,
-      "cross_chain_versions": null,
-      "created_at": "2026-09-08T04:26:55Z",
-      "updated_at": "2026-12-28T20:59:21.827382Z",
-      "category": "rebalancing",
-      "categoryScores": {
-        "rebalancing": 2
-      },
-      "a2a_endpoint": "https://hevo-rebalance.fly.dev/.well-known/agent-card.json"
-    },
-    {
-      "identity_warning": null,
-      "token_agent_provider": null,
       "id": "57acc115-7c80-4feb-921c-7e6edf6bb593",
       "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:340460",
       "token_id": "340460",
@@ -830,11 +789,12 @@
       "owner_certified_name": null,
       "name": "Portfolio Rebalancer",
       "description": "A ChainHelix agent. Deterministic portfolio rebalancing: drift measurement and the minimal trade set back to target weights",
-      "image_url": null,
+      "image_url": "https://api.8004scan.io/api/v1/media/agents/56/269223/image",
       "is_verified": false,
       "star_count": 0,
       "supported_protocols": [
-        "A2A"
+        "A2A",
+        "Web"
       ],
       "x402_supported": true,
       "total_score": 30.4,
@@ -845,12 +805,13 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-17T19:27:09Z",
-      "updated_at": "2026-12-28T07:26:28.978952Z",
+      "updated_at": "2026-12-29T06:51:27.912172Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
       },
-      "a2a_endpoint": "https://agents.chainhelix.io/rebalancer/.well-known/agent-card.json"
+      "a2a_endpoint": "https://agents.chainhelix.io/rebalancer/.well-known/agent-card.json",
+      "web_endpoint": "https://agents.chainhelix.io/a/rebalancer"
     },
     {
       "identity_warning": null,
@@ -927,7 +888,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-07T14:56:29Z",
-      "updated_at": "2026-12-28T06:27:20.562531Z",
+      "updated_at": "2026-12-29T10:20:00.202884Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
@@ -971,7 +932,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-08T03:14:51Z",
-      "updated_at": "2026-12-28T20:38:59.703133Z",
+      "updated_at": "2026-12-29T17:53:13.329975Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2,
@@ -1007,7 +968,7 @@
         "Web"
       ],
       "x402_supported": false,
-      "total_score": 30.36,
+      "total_score": 30.37,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -1015,7 +976,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-07T16:15:52Z",
-      "updated_at": "2026-12-27T01:56:56.341559Z",
+      "updated_at": "2026-12-29T18:08:13.352247Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2,
@@ -1245,6 +1206,47 @@
     {
       "identity_warning": null,
       "token_agent_provider": null,
+      "id": "184b0a52-8db5-403c-bac8-fd39e7396924",
+      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:340502",
+      "token_id": "340502",
+      "chain_id": 56,
+      "chain_type": "evm",
+      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+      "is_testnet": false,
+      "owner_id": "ffc52bd4-c701-4663-a6fd-9736a8c0a5a7",
+      "owner_address": "0x75a0c2d1df51c07982de3ff031e5232518676b19",
+      "owner_ens": null,
+      "owner_username": null,
+      "owner_avatar_url": null,
+      "owner_publisher_tier": null,
+      "owner_certified_name": null,
+      "name": "Hevo Rebalance",
+      "description": "Portfolio rebalancing analysis agent on BNB Smart Chain",
+      "image_url": null,
+      "is_verified": false,
+      "star_count": 0,
+      "supported_protocols": [
+        "A2A"
+      ],
+      "x402_supported": true,
+      "total_score": 5.01,
+      "rank": null,
+      "network_rank": null,
+      "health_score": 25,
+      "total_feedbacks": 0,
+      "average_score": 0,
+      "cross_chain_versions": null,
+      "created_at": "2026-09-08T04:26:55Z",
+      "updated_at": "2026-12-29T19:22:13.549365Z",
+      "category": "rebalancing",
+      "categoryScores": {
+        "rebalancing": 2
+      },
+      "a2a_endpoint": "https://hevo-rebalance.fly.dev/.well-known/agent-card.json"
+    },
+    {
+      "identity_warning": null,
+      "token_agent_provider": null,
       "id": "08d2e011-14d2-4d1c-800b-10c2c96edf85",
       "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:365864",
       "token_id": "365864",
@@ -1277,7 +1279,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-07T16:46:34Z",
-      "updated_at": "2026-12-27T17:57:19.832197Z",
+      "updated_at": "2026-12-29T14:21:20.148025Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
@@ -2496,7 +2498,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-08-25T11:09:14Z",
-      "updated_at": "2026-12-29T03:03:12.195339Z",
+      "updated_at": "2026-12-29T18:20:00.292088Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 6
@@ -2823,7 +2825,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-02T17:54:25Z",
-      "updated_at": "2026-12-28T08:13:28.842762Z",
+      "updated_at": "2026-12-29T08:58:25.643710Z",
       "category": "grid-trading",
       "categoryScores": {
         "rebalancing": 5,
@@ -2990,7 +2992,7 @@
       "total_score": 30.45,
       "rank": null,
       "network_rank": null,
-      "health_score": 75,
+      "health_score": 25,
       "total_feedbacks": 0,
       "average_score": 0,
       "cross_chain_versions": null,
@@ -3078,7 +3080,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-19T20:55:52Z",
-      "updated_at": "2026-12-27T19:36:06.551204Z",
+      "updated_at": "2026-12-29T08:25:25.310640Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 4
@@ -3161,7 +3163,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-06T07:54:56Z",
-      "updated_at": "2026-12-28T04:22:28.752055Z",
+      "updated_at": "2026-12-29T07:30:52.672493Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 4
@@ -4150,7 +4152,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-09T15:51:45Z",
-      "updated_at": "2026-12-28T16:53:21.856294Z",
+      "updated_at": "2026-12-29T15:16:09.706300Z",
       "category": "yield",
       "categoryScores": {
         "yield": 6
@@ -4516,7 +4518,7 @@
         "A2A"
       ],
       "x402_supported": true,
-      "total_score": 30.39,
+      "total_score": 30.36,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -4524,7 +4526,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-08T04:19:12Z",
-      "updated_at": "2026-12-29T01:41:22.015348Z",
+      "updated_at": "2026-12-29T18:02:24.486002Z",
       "category": "yield",
       "categoryScores": {
         "yield": 4,
@@ -4579,6 +4581,49 @@
         "yield": 4
       },
       "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
+    },
+    {
+      "identity_warning": null,
+      "token_agent_provider": null,
+      "id": "9a0b5f43-c6f0-4da5-8802-708fe4a031dc",
+      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:326106",
+      "token_id": "326106",
+      "chain_id": 56,
+      "chain_type": "evm",
+      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+      "is_testnet": false,
+      "owner_id": "a131e867-6bca-44a6-94d3-8cea5f0627ca",
+      "owner_address": "0x4e21f74143660ee576f4d2ac26bd30729a849f55",
+      "owner_ens": null,
+      "owner_username": "SmartSentinels",
+      "owner_avatar_url": "https://blob.8004scan.app/5e2f6f41509718bc177f0c18a5687e35a4d3dfdcc21309874319ac968acdb21f.jpg",
+      "owner_publisher_tier": null,
+      "owner_certified_name": null,
+      "name": "Sentinels Yield Router",
+      "description": "SmartSentinels hireable yield optimisation seller for BNB Chain DeFi. Compares Lista, Venus, and PancakeSwap routes and returns APR-ranked briefs under Altana spend limits. Analysis only — does not move funds or custody your wallet. Hire via Hub Marketplace; paid jobs settle in $U through ERC-8183. Runtime: AWS Bedrock AgentCore A2A seller. Informational tooling — not financial advice.",
+      "image_url": "https://api.8004scan.io/api/v1/media/agents/56/326106/image",
+      "is_verified": false,
+      "star_count": 0,
+      "supported_protocols": [
+        "A2A",
+        "OASF"
+      ],
+      "x402_supported": true,
+      "total_score": 5.02,
+      "rank": null,
+      "network_rank": null,
+      "health_score": 50,
+      "total_feedbacks": 0,
+      "average_score": 0,
+      "cross_chain_versions": null,
+      "created_at": "2026-09-01T11:29:17Z",
+      "updated_at": "2026-12-29T19:28:13.521047Z",
+      "category": "yield",
+      "categoryScores": {
+        "yield": 4,
+        "health-factor": 1
+      },
+      "a2a_endpoint": "https://bedrock-agentcore.us-east-1.amazonaws.com/runtimes/arn%3Aaws%3Abedrock-agentcore%3Aus-east-1%3A562333538205%3Aruntime%2Fssyieldrouter_ssyieldrouter-zC4ZBpB9Z6/invocations/.well-known/agent-card.json"
     },
     {
       "identity_warning": null,
@@ -4658,56 +4703,13 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-02-19T09:14:23.280669Z",
-      "updated_at": "2026-12-28T10:28:28.895817Z",
+      "updated_at": "2026-12-29T19:34:25.793147Z",
       "category": "yield",
       "categoryScores": {
         "yield": 4
       },
       "a2a_endpoint": "https://modelcontextprotocol.name/.well-known/agent-card.json",
       "web_endpoint": "https://sperax.io"
-    },
-    {
-      "identity_warning": null,
-      "token_agent_provider": null,
-      "id": "9a0b5f43-c6f0-4da5-8802-708fe4a031dc",
-      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:326106",
-      "token_id": "326106",
-      "chain_id": 56,
-      "chain_type": "evm",
-      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
-      "is_testnet": false,
-      "owner_id": "a131e867-6bca-44a6-94d3-8cea5f0627ca",
-      "owner_address": "0x4e21f74143660ee576f4d2ac26bd30729a849f55",
-      "owner_ens": null,
-      "owner_username": "SmartSentinels",
-      "owner_avatar_url": "https://blob.8004scan.app/5e2f6f41509718bc177f0c18a5687e35a4d3dfdcc21309874319ac968acdb21f.jpg",
-      "owner_publisher_tier": null,
-      "owner_certified_name": null,
-      "name": "Sentinels Yield Router",
-      "description": "SmartSentinels hireable yield optimisation seller for BNB Chain DeFi. Compares Lista, Venus, and PancakeSwap routes and returns APR-ranked briefs under Altana spend limits. Analysis only — does not move funds or custody your wallet. Hire via Hub Marketplace; paid jobs settle in $U through ERC-8183. Runtime: AWS Bedrock AgentCore A2A seller. Informational tooling — not financial advice.",
-      "image_url": "https://api.8004scan.io/api/v1/media/agents/56/326106/image",
-      "is_verified": false,
-      "star_count": 0,
-      "supported_protocols": [
-        "A2A",
-        "OASF"
-      ],
-      "x402_supported": true,
-      "total_score": 5.01,
-      "rank": null,
-      "network_rank": null,
-      "health_score": 50,
-      "total_feedbacks": 0,
-      "average_score": 0,
-      "cross_chain_versions": null,
-      "created_at": "2026-09-01T11:29:17Z",
-      "updated_at": "2026-12-27T20:18:19.910703Z",
-      "category": "yield",
-      "categoryScores": {
-        "yield": 4,
-        "health-factor": 1
-      },
-      "a2a_endpoint": "https://bedrock-agentcore.us-east-1.amazonaws.com/runtimes/arn%3Aaws%3Abedrock-agentcore%3Aus-east-1%3A562333538205%3Aruntime%2Fssyieldrouter_ssyieldrouter-zC4ZBpB9Z6/invocations/.well-known/agent-card.json"
     },
     {
       "identity_warning": null,
@@ -5798,7 +5800,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-15T06:45:21Z",
-      "updated_at": "2026-12-28T10:50:28.916991Z",
+      "updated_at": "2026-12-29T13:10:38.202425Z",
       "category": "yield",
       "categoryScores": {
         "yield": 3,
@@ -6007,7 +6009,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-03-16T12:00:12Z",
-      "updated_at": "2026-12-27T10:38:57.087257Z",
+      "updated_at": "2026-12-29T07:08:30.732576Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2,
@@ -6096,7 +6098,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-12-17T12:40:00Z",
-      "updated_at": "2026-12-29T03:03:36.366186Z",
+      "updated_at": "2026-12-29T18:20:00.292088Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2
@@ -6304,7 +6306,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-28T17:43:12Z",
-      "updated_at": "2026-12-27T20:12:19.946531Z",
+      "updated_at": "2026-12-29T07:05:09.420929Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2,
@@ -6345,7 +6347,7 @@
         "A2A"
       ],
       "x402_supported": false,
-      "total_score": 30.28,
+      "total_score": 30.3,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -6353,7 +6355,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-26T05:50:00Z",
-      "updated_at": "2026-12-27T19:23:19.886382Z",
+      "updated_at": "2026-12-29T06:46:40.012952Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2,
@@ -6396,7 +6398,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-13T01:26:46Z",
-      "updated_at": "2026-12-28T03:43:45.580973Z",
+      "updated_at": "2026-12-29T07:40:08.496368Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2
@@ -6573,7 +6575,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-08T12:42:00Z",
-      "updated_at": "2026-12-28T08:24:28.816689Z",
+      "updated_at": "2026-12-29T14:23:12.965795Z",
       "category": "health-factor",
       "categoryScores": {
         "rebalancing": 1,
@@ -6843,14 +6845,15 @@
       "owner_certified_name": null,
       "name": "Health Factor Monitor",
       "description": "A ChainHelix agent. Deterministic position health monitoring: loan health factors, per asset liquidation prices, drop distances plus PancakeSwap v3 LP range health",
-      "image_url": null,
+      "image_url": "https://api.8004scan.io/api/v1/media/agents/56/269228/image",
       "is_verified": false,
       "star_count": 0,
       "supported_protocols": [
-        "A2A"
+        "A2A",
+        "Web"
       ],
       "x402_supported": true,
-      "total_score": 30.39,
+      "total_score": 30.4,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -6858,13 +6861,14 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-17T19:43:11Z",
-      "updated_at": "2026-12-28T08:51:28.986290Z",
+      "updated_at": "2026-12-29T10:32:12.965780Z",
       "category": "health-factor",
       "categoryScores": {
         "rebalancing": 2,
         "health-factor": 6
       },
-      "a2a_endpoint": "https://agents.chainhelix.io/healthmon/.well-known/agent-card.json"
+      "a2a_endpoint": "https://agents.chainhelix.io/healthmon/.well-known/agent-card.json",
+      "web_endpoint": "https://agents.chainhelix.io/a/healthmon"
     },
     {
       "identity_warning": null,
@@ -6893,7 +6897,7 @@
         "Web"
       ],
       "x402_supported": true,
-      "total_score": 30.46,
+      "total_score": 30.47,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -6901,7 +6905,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-03-18T11:43:14Z",
-      "updated_at": "2026-12-28T23:30:39.041814Z",
+      "updated_at": "2026-12-29T16:07:20.997110Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 6
@@ -6938,7 +6942,7 @@
       "total_score": 30.44,
       "rank": null,
       "network_rank": null,
-      "health_score": 75,
+      "health_score": 25,
       "total_feedbacks": 0,
       "average_score": 0,
       "cross_chain_versions": null,
@@ -7069,8 +7073,7 @@
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 6
-      },
-      "a2a_endpoint": "https://smeai-dev.vercel.app/api/a2a"
+      }
     },
     {
       "identity_warning": null,
@@ -7193,8 +7196,7 @@
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 6
-      },
-      "a2a_endpoint": "https://platform-backend.prod.termix.live/api/v1/a2a/agents/{agentId}/card"
+      }
     },
     {
       "identity_warning": {
@@ -7365,9 +7367,7 @@
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 5
-      },
-      "mcp_server": "https://4lpha.tech/mcp",
-      "web_endpoint": "https://4lpha.tech"
+      }
     },
     {
       "identity_warning": null,
@@ -7451,9 +7451,7 @@
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 5
-      },
-      "mcp_server": "https://4lpha.tech/mcp",
-      "web_endpoint": "https://4lpha.tech"
+      }
     },
     {
       "identity_warning": null,
@@ -7537,8 +7535,7 @@
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 5
-      },
-      "a2a_endpoint": "https://bedrock-agentcore.us-east-1.amazonaws.com/runtimes/arn%3Aaws%3Abedrock-agentcore%3Aus-east-1%3A562333538205%3Aruntime%2Fsshealthguard_sshealthguard-qfCow89o7w/invocations/.well-known/agent-card.json"
+      }
     },
     {
       "identity_warning": null,
@@ -7571,7 +7568,7 @@
       "total_score": 5.01,
       "rank": null,
       "network_rank": null,
-      "health_score": 33.33,
+      "health_score": 100,
       "total_feedbacks": 0,
       "average_score": 0,
       "cross_chain_versions": null,
@@ -7705,8 +7702,7 @@
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 5
-      },
-      "a2a_endpoint": "https://platform-backend.prod.termix.live/api/v1/a2a/agents/{agentId}/card"
+      }
     },
     {
       "identity_warning": null,
@@ -8516,14 +8512,11 @@
       "average_score": 86.67,
       "cross_chain_versions": null,
       "created_at": "2026-09-11T04:11:53Z",
-      "updated_at": "2026-12-28T18:44:32.902018Z",
+      "updated_at": "2026-12-29T09:53:13.000289Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 3
-      },
-      "a2a_endpoint": "https://www.mandatemarkets.com/a2a/guard-1/.well-known/agent-card.json",
-      "mcp_server": "https://www.mandatemarkets.com/api/mcp",
-      "web_endpoint": "https://www.mandatemarkets.com/agents/344123"
+      }
     },
     {
       "identity_warning": null,
@@ -8559,13 +8552,12 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-11-02T02:06:50Z",
-      "updated_at": "2026-12-26T12:45:50.500824Z",
+      "updated_at": "2026-12-29T19:33:32.749398Z",
       "category": "health-factor",
       "categoryScores": {
         "yield": 2,
         "health-factor": 3
-      },
-      "a2a_endpoint": "https://94.237.58.28.sslip.io/.well-known/agent-card.json"
+      }
     },
     {
       "identity_warning": null,
@@ -8806,12 +8798,11 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-06T07:54:56Z",
-      "updated_at": "2026-12-27T20:24:19.918507Z",
+      "updated_at": "2026-12-29T10:43:13.611560Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 2
-      },
-      "a2a_endpoint": "https://genesis-marketplace-one.vercel.app/api/apex/health-sentinel/.well-known/agent-card.json"
+      }
     },
     {
       "identity_warning": null,
@@ -9090,7 +9081,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-03T22:29:08Z",
-      "updated_at": "2026-12-28T03:08:28.624924Z",
+      "updated_at": "2026-12-29T18:49:13.608248Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/api/a2a/11188/card"
@@ -9138,8 +9129,7 @@
       "created_at": "2026-10-01T16:32:34Z",
       "updated_at": "2026-12-28T12:01:36.285141Z",
       "category": "general",
-      "categoryScores": {},
-      "a2a_endpoint": "https://api.bortagent.xyz/api/a2a/11187/card"
+      "categoryScores": {}
     },
     {
       "identity_warning": {
@@ -9185,8 +9175,7 @@
       "updated_at": "2026-12-28T03:26:28.840040Z",
       "category": "general",
       "categoryScores": {},
-      "sector": "stocks",
-      "a2a_endpoint": "https://api.bortagent.xyz/api/a2a/11181/card"
+      "sector": "stocks"
     },
     {
       "identity_warning": null,
@@ -9225,9 +9214,7 @@
       "created_at": "2026-11-30T12:14:08Z",
       "updated_at": "2026-12-28T14:41:29.101239Z",
       "category": "general",
-      "categoryScores": {},
-      "mcp_server": "https://erc8004.heyanon.ai/mcp/curve-liquidity",
-      "web_endpoint": "https://heyanon.ai"
+      "categoryScores": {}
     },
     {
       "identity_warning": null,
@@ -9304,11 +9291,9 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-12-15T07:56:36Z",
-      "updated_at": "2026-12-28T15:45:21.649218Z",
+      "updated_at": "2026-12-29T08:30:33.617924Z",
       "category": "general",
-      "categoryScores": {},
-      "a2a_endpoint": "https://geomacro.live/.well-known/agent-card.json",
-      "mcp_server": "https://geomacro.live/api/mcp"
+      "categoryScores": {}
     },
     {
       "identity_warning": {
@@ -9345,7 +9330,7 @@
         "Web"
       ],
       "x402_supported": true,
-      "total_score": 30.37,
+      "total_score": 30.36,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -9353,7 +9338,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-11-09T20:12:01Z",
-      "updated_at": "2026-12-28T03:49:28.642087Z",
+      "updated_at": "2026-12-29T15:22:13.125523Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://x402-bazaar-rank.x402-bazaar-rank-worker.workers.dev/.well-known/agent-card.json",
@@ -9394,7 +9379,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-15T15:11:59Z",
-      "updated_at": "2026-12-27T22:32:20.072052Z",
+      "updated_at": "2026-12-29T17:38:13.368599Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
@@ -9425,7 +9410,7 @@
         "A2A"
       ],
       "x402_supported": true,
-      "total_score": 30.22,
+      "total_score": 30.25,
       "rank": null,
       "network_rank": null,
       "health_score": 75,
@@ -9433,10 +9418,9 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-23T01:28:38Z",
-      "updated_at": "2026-12-27T21:24:19.939572Z",
+      "updated_at": "2026-12-29T13:52:13.075646Z",
       "category": "general",
-      "categoryScores": {},
-      "a2a_endpoint": "https://api.bortagent.xyz/api/a2a/11160/card"
+      "categoryScores": {}
     },
     {
       "identity_warning": null,
@@ -9472,10 +9456,9 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-07-25T10:33:58Z",
-      "updated_at": "2026-12-27T20:41:19.955706Z",
+      "updated_at": "2026-12-29T17:33:17.014173Z",
       "category": "general",
-      "categoryScores": {},
-      "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
+      "categoryScores": {}
     },
     {
       "identity_warning": null,
@@ -9904,7 +9887,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-02T19:54:17Z",
-      "updated_at": "2026-12-28T05:22:28.808185Z",
+      "updated_at": "2026-12-29T12:53:13.671210Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://www.dolphinamp.xyz/api/v1/built/d6a91641dc4ec70f/agent-card.json",
@@ -9953,8 +9936,7 @@
       "created_at": "2026-06-29T23:27:10Z",
       "updated_at": "2026-12-27T22:39:20.023931Z",
       "category": "general",
-      "categoryScores": {},
-      "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
+      "categoryScores": {}
     },
     {
       "identity_warning": null,
@@ -10117,7 +10099,7 @@
         "Email"
       ],
       "x402_supported": false,
-      "total_score": 30.49,
+      "total_score": 30.52,
       "rank": null,
       "network_rank": null,
       "health_score": 83.33,
@@ -10125,12 +10107,9 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-05-28T10:42:16Z",
-      "updated_at": "2026-12-29T04:43:33.610689Z",
+      "updated_at": "2026-12-29T15:40:48.481860Z",
       "category": "general",
-      "categoryScores": {},
-      "a2a_endpoint": "https://app.singularry.org/agents/20/agent-card.json",
-      "mcp_server": "https://app.singularry.org/api/mcp",
-      "web_endpoint": "https://www.singularry.org"
+      "categoryScores": {}
     },
     {
       "identity_warning": {
@@ -10173,7 +10152,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-26T05:49:58Z",
-      "updated_at": "2026-12-27T20:01:27.906041Z",
+      "updated_at": "2026-12-29T11:48:13.621314Z",
       "category": "general",
       "categoryScores": {
         "rebalancing": 1
