@@ -1,14 +1,14 @@
 {
   "chainId": 56,
-  "snapshotTime": "2026-12-30T19:14:25.220Z",
+  "snapshotTime": "2026-12-31T05:37:22.666Z",
   "funnel": {
     "fetched": 2785,
-    "upstreamTotal": 403878,
-    "deduped": 1918,
+    "upstreamTotal": 404156,
+    "deduped": 1937,
     "selected": 247,
-    "registryTotal": 403878,
-    "declarers": 141,
-    "endpointsRecovered": 141,
+    "registryTotal": 404156,
+    "declarers": 140,
+    "endpointsRecovered": 140,
     "seededApplied": 0
   },
   "counts": {
