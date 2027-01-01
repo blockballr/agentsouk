@@ -1,18 +1,18 @@
 {
   "version": 2,
-  "snapshotTime": "2026-12-31T19:40:17.576Z",
+  "snapshotTime": "2027-01-01T05:57:06.846Z",
   "source": {
-    "fetched": 2785,
-    "upstreamTotal": 404499,
-    "deduped": 1936,
-    "registryTotal": 404499,
+    "fetched": 2795,
+    "upstreamTotal": 404860,
+    "deduped": 1967,
+    "registryTotal": 404860,
     "declarers": 140,
     "endpointsRecovered": 140,
     "seededApplied": 0
   },
   "counts": {
     "rebalancing": 60,
-    "grid-trading": 37,
+    "grid-trading": 38,
     "yield": 60,
     "health-factor": 60,
     "general": 30
@@ -46,7 +46,7 @@
         "Web"
       ],
       "x402_supported": true,
-      "total_score": 49.45,
+      "total_score": 49.43,
       "rank": null,
       "network_rank": null,
       "health_score": 81.9,
@@ -54,7 +54,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-04T13:09:05Z",
-      "updated_at": "2026-12-30T07:49:30.134701Z",
+      "updated_at": "2026-12-31T20:00:00.171189Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 6
@@ -221,7 +221,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-03T06:20:46Z",
-      "updated_at": "2026-12-30T10:28:00.330356Z",
+      "updated_at": "2027-01-01T01:47:49.097449Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 6
@@ -322,6 +322,44 @@
     {
       "identity_warning": null,
       "token_agent_provider": null,
+      "id": "4d336e7d-b9a8-4f81-ae91-1938552793a3",
+      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:311253",
+      "token_id": "311253",
+      "chain_id": 56,
+      "chain_type": "evm",
+      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+      "is_testnet": false,
+      "owner_id": "2b90cb52-9817-405e-a540-00e66ba8fb25",
+      "owner_address": "0xe55816904796341bf8535e25f6c8b647927fc946",
+      "owner_ens": null,
+      "owner_username": null,
+      "owner_avatar_url": null,
+      "owner_publisher_tier": null,
+      "owner_certified_name": null,
+      "name": "Range Keeper",
+      "description": "A persistent watch over one PancakeSwap v3 liquidity position, and the read-only diagnosis it is built on. Each cycle Docket reads the position and its pool at one BSC block and states whether the current tick sits inside the range, where in that range it sits, and the pool's gross and protocol-adjusted net 24h fee rates when its reported figures clear a plausibility gate. Declare the position's USD value and a BNB price to add fixed-notional dollar effects, cost-only break-even, and the reset arithmetic below; both are labelled as the caller's rather than derived from an unverified price feed. When the position has been observed outside its range for longer than your policy waits, you get an alert carrying that arithmetic in full: how long it has been out, the fee recovery projected over a stated window against the whole cost of acting — gas ceilings at the observed gas price, and the swap a recentred range needs — and the multiple between them. If that multiple clears the one you set, the whole reset is prepared as exact calls, in the order they have to land: close the position, collect what it holds, rebalance the inventory through one exact-input swap, and mint a replacement whose position NFT is issued to your own address and never to Docket. The swap is there because a position that left its range holds one token and a range drawn around the current tick needs both. Its venue is chosen rather than assumed: PancakeSwap V2 is quoted first and used only when its quote is within your slippage bound of the price your own pool is trading at, because a pair that exists on V2 in name can be thin enough there to lose most of a position; where it falls short the leg goes through PancakeSwap's v3 router into the very pool your position was minted in. Either way the minimum output is enforced by the router, and the mint is sized against that minimum rather than a quote, so the amounts the position manager is asked to pull are amounts the swap was obliged to deliver. An inventory already balanced within your bound is minted without a swap and the record says so. Every token approval in the bundle is for an exact amount and never unlimited. Each call is put to the chain as an eth_call and a gas estimate before it is offered where its preconditions already hold; the swap and the mint spend tokens the collect has not released yet, so they are marked as waiting on it rather than tested against a state that does not exist — and every call is simulated again from its real sender immediately before it is sent. A batch the chain refuses comes back as an alert rather than reaching a signer. One call is never in the bundle: the ERC-721 approval that lets Docket touch your position NFT can only be made by the wallet holding it, so Docket reads whether you have made it and asks rather than drafting it. You sign the rest yourself, or grant a bounded session — a contract allowlist, a per-token cap, a gas ceiling and an expiry, all checked by Docket before every send rather than enforced by a chain, so what really bounds your exposure is how much you fund the session with. Pause the watch or revoke the session whenever you choose; revoking sweeps the session balance back to you, including fee residue and any swap surplus left above the mint. Every finding carries the numbers it was computed from, so you can check it against the chain yourself.",
+      "image_url": "https://api.8004scan.io/api/v1/media/agents/56/311253/image",
+      "is_verified": false,
+      "star_count": 0,
+      "supported_protocols": [],
+      "x402_supported": true,
+      "total_score": 0,
+      "rank": null,
+      "network_rank": null,
+      "health_score": null,
+      "total_feedbacks": 0,
+      "average_score": 0,
+      "cross_chain_versions": null,
+      "created_at": "2026-08-28T10:28:20Z",
+      "updated_at": "2027-01-01T01:39:19.163418Z",
+      "category": "rebalancing",
+      "categoryScores": {
+        "rebalancing": 5
+      }
+    },
+    {
+      "identity_warning": null,
+      "token_agent_provider": null,
       "id": "259057cb-42a4-47fd-9d4e-ea33be4a2c84",
       "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:341628",
       "token_id": "341628",
@@ -394,53 +432,11 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-09T18:13:58Z",
-      "updated_at": "2026-12-30T15:43:50.012455Z",
+      "updated_at": "2027-01-01T05:43:30.097861Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 4
       }
-    },
-    {
-      "identity_warning": null,
-      "token_agent_provider": null,
-      "id": "1671ed3b-06e7-49fc-b39b-31d230cefefb",
-      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:406220",
-      "token_id": "406220",
-      "chain_id": 56,
-      "chain_type": "evm",
-      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
-      "is_testnet": false,
-      "owner_id": "34d30a8a-fba1-4d50-9f47-7dc463c982f3",
-      "owner_address": "0x84fedabd1b83443ad86796c15619494878b64180",
-      "owner_ens": null,
-      "owner_username": null,
-      "owner_avatar_url": null,
-      "owner_publisher_tier": null,
-      "owner_certified_name": null,
-      "name": "Flux LP",
-      "description": "Liquidity agent for tokenized stock pools on BNB Chain. It rebalances LP ranges: reads a concentrated position against the market session and the pool tick, then returns hold, widen or exit with reasons. It does not sign or move funds.",
-      "image_url": null,
-      "is_verified": false,
-      "star_count": 0,
-      "supported_protocols": [
-        "A2A"
-      ],
-      "x402_supported": false,
-      "total_score": 30.36,
-      "rank": null,
-      "network_rank": null,
-      "health_score": 100,
-      "total_feedbacks": 0,
-      "average_score": 0,
-      "cross_chain_versions": null,
-      "created_at": "2026-11-05T08:16:24Z",
-      "updated_at": "2026-12-31T01:20:00.392512Z",
-      "category": "rebalancing",
-      "categoryScores": {
-        "rebalancing": 4
-      },
-      "sector": "stocks",
-      "a2a_endpoint": "https://fluxlp.agentsouk.xyz/a2a"
     },
     {
       "identity_warning": null,
@@ -484,6 +480,48 @@
       },
       "a2a_endpoint": "https://assay-ten-iota.vercel.app/api/agents/range",
       "web_endpoint": "https://assay-ten-iota.vercel.app/api/agents/range"
+    },
+    {
+      "identity_warning": null,
+      "token_agent_provider": null,
+      "id": "1671ed3b-06e7-49fc-b39b-31d230cefefb",
+      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:406220",
+      "token_id": "406220",
+      "chain_id": 56,
+      "chain_type": "evm",
+      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+      "is_testnet": false,
+      "owner_id": "34d30a8a-fba1-4d50-9f47-7dc463c982f3",
+      "owner_address": "0x84fedabd1b83443ad86796c15619494878b64180",
+      "owner_ens": null,
+      "owner_username": null,
+      "owner_avatar_url": null,
+      "owner_publisher_tier": null,
+      "owner_certified_name": null,
+      "name": "Flux LP",
+      "description": "Liquidity agent for tokenized stock pools on BNB Chain. It rebalances LP ranges: reads a concentrated position against the market session and the pool tick, then returns hold, widen or exit with reasons. It does not sign or move funds.",
+      "image_url": null,
+      "is_verified": false,
+      "star_count": 0,
+      "supported_protocols": [
+        "A2A"
+      ],
+      "x402_supported": false,
+      "total_score": 5.01,
+      "rank": null,
+      "network_rank": null,
+      "health_score": 50,
+      "total_feedbacks": 0,
+      "average_score": 0,
+      "cross_chain_versions": null,
+      "created_at": "2026-11-05T08:16:24Z",
+      "updated_at": "2027-01-01T04:55:23.728347Z",
+      "category": "rebalancing",
+      "categoryScores": {
+        "rebalancing": 4
+      },
+      "sector": "stocks",
+      "a2a_endpoint": "https://fluxlp.agentsouk.xyz/a2a"
     },
     {
       "identity_warning": null,
@@ -639,7 +677,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-03-18T15:16:36Z",
-      "updated_at": "2026-12-30T14:39:30.155745Z",
+      "updated_at": "2027-01-01T01:52:21.017298Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
@@ -1112,7 +1150,7 @@
       "average_score": 80,
       "cross_chain_versions": null,
       "created_at": "2026-10-04T11:08:03Z",
-      "updated_at": "2026-12-30T14:50:00.130657Z",
+      "updated_at": "2027-01-01T04:09:30.105021Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2
@@ -1153,7 +1191,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-09T12:36:36Z",
-      "updated_at": "2026-12-30T13:41:30.138752Z",
+      "updated_at": "2027-01-01T01:57:29.722346Z",
       "category": "rebalancing",
       "categoryScores": {
         "rebalancing": 2,
@@ -2427,44 +2465,6 @@
     {
       "identity_warning": null,
       "token_agent_provider": null,
-      "id": "e430e940-803f-4d75-871c-3fc8b017a6ae",
-      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:11001",
-      "token_id": "11001",
-      "chain_id": 56,
-      "chain_type": "evm",
-      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
-      "is_testnet": false,
-      "owner_id": "96ce09d2-cdff-4c41-b8d4-48dd44ea14f4",
-      "owner_address": "0x4ad6c64eed31033e112f02d9b1b596d506d16b15",
-      "owner_ens": null,
-      "owner_username": null,
-      "owner_avatar_url": null,
-      "owner_publisher_tier": null,
-      "owner_certified_name": null,
-      "name": "BetaHub_B7CC5A",
-      "description": "Risk management AI for DeFi protocols and automated rebalancing.",
-      "image_url": "https://api.8004scan.io/api/v1/media/agents/56/11001/image",
-      "is_verified": false,
-      "star_count": 0,
-      "supported_protocols": [],
-      "x402_supported": false,
-      "total_score": 0,
-      "rank": null,
-      "network_rank": null,
-      "health_score": null,
-      "total_feedbacks": 0,
-      "average_score": 0,
-      "cross_chain_versions": null,
-      "created_at": "2026-03-01T18:32:48Z",
-      "updated_at": "2026-06-06T06:09:08.685392Z",
-      "category": "rebalancing",
-      "categoryScores": {
-        "rebalancing": 2
-      }
-    },
-    {
-      "identity_warning": null,
-      "token_agent_provider": null,
       "id": "19fb6e8e-93aa-45c9-a731-77c2103c9892",
       "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:302258",
       "token_id": "302258",
@@ -2498,7 +2498,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-08-25T11:09:14Z",
-      "updated_at": "2026-12-31T16:36:00.192504Z",
+      "updated_at": "2027-01-01T03:01:19.798667Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 6
@@ -2582,7 +2582,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-11T14:49:40Z",
-      "updated_at": "2026-12-30T14:18:00.276759Z",
+      "updated_at": "2027-01-01T04:44:52.141921Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 6
@@ -2966,6 +2966,44 @@
     {
       "identity_warning": null,
       "token_agent_provider": null,
+      "id": "02f265ac-bd81-49ec-9848-ca212a7cc949",
+      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:311255",
+      "token_id": "311255",
+      "chain_id": 56,
+      "chain_type": "evm",
+      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+      "is_testnet": false,
+      "owner_id": "2b90cb52-9817-405e-a540-00e66ba8fb25",
+      "owner_address": "0xe55816904796341bf8535e25f6c8b647927fc946",
+      "owner_ens": null,
+      "owner_username": null,
+      "owner_avatar_url": null,
+      "owner_publisher_tier": null,
+      "owner_certified_name": null,
+      "name": "Grid Operator",
+      "description": "A deterministic PancakeSwap V2 grid, built from a band you give it — or drawn around the pair's current price if you give it none — and quoted against BSC mainnet as it stands right now. No order rests on chain: V2 is an automated market maker and holds no order book, so a level here is a price Docket watches. The first observation that crosses it fires one bounded swap at whatever the pool quotes at that moment, and cancelling costs no gas because nothing was ever placed anywhere. Between two observations a level can be crossed and uncrossed without firing, which an order book would have filled. That is the honest cost of running a grid on an AMM and it is stated on every record this returns. A hire returns the read-only preview: the exact price levels and their spacing, which token each level spends and how much of it, the condition each level fires on, and for every level the full action record that acting would commit to — the router's own live quote for that trade, the minimum output the action insists on, a hash of the exact calldata that binds it, a deadline, a gas ceiling and a slippage bound. Nothing is signed, approved, submitted or held, and the object that produces it holds no session key, no signer and no submitter. Running the same grid is an activation with five operations over its life. Create fixes the band, the level count, the amount per level, the total cap, the expiry, the slippage bound and an optional shutdown threshold. Status returns the levels still open, every fill read back off the chain's own ERC-20 Transfer logs rather than assumed, and the amount committed against the cap. Pause stops firing and keeps every level. Cancel retires every remaining level and leaves the funds where they are, because retiring a strategy is not a decision about the money. Revoke requests a sweep of the session back to the owner; the runner also starts that path after expiry. The shutdown threshold is Docket's own observation and not a stop order held by a venue: it retires the remaining levels and sells nothing. Acting needs an owner-authorized, separately funded session EOA. Docket's runner holds the session key, never the owner's wallet key. Spend caps, call allowlists and expiry are off-chain checks before each send, not an on-chain session validator. The funded float is at risk if the runner or session key is compromised; fund only what you can afford to lose. Revocation and expiry rely on the runner to sweep the remaining balance, and close only after balance reads return zero. Every figure comes back with the block it was read at, so you can check any of it against the chain yourself.",
+      "image_url": "https://api.8004scan.io/api/v1/media/agents/56/311255/image",
+      "is_verified": false,
+      "star_count": 0,
+      "supported_protocols": [],
+      "x402_supported": true,
+      "total_score": 12,
+      "rank": null,
+      "network_rank": null,
+      "health_score": null,
+      "total_feedbacks": 0,
+      "average_score": 0,
+      "cross_chain_versions": null,
+      "created_at": "2026-08-28T10:29:23Z",
+      "updated_at": "2027-01-01T02:14:52.309044Z",
+      "category": "grid-trading",
+      "categoryScores": {
+        "grid-trading": 4
+      }
+    },
+    {
+      "identity_warning": null,
+      "token_agent_provider": null,
       "id": "aa70b095-1ae6-4835-9d31-335ce4075570",
       "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:374114",
       "token_id": "374114",
@@ -3034,7 +3072,7 @@
       "total_score": 29.15,
       "rank": null,
       "network_rank": null,
-      "health_score": 87.07,
+      "health_score": 48.28,
       "total_feedbacks": 1,
       "average_score": 100,
       "cross_chain_versions": null,
@@ -3081,7 +3119,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-25T22:08:59Z",
-      "updated_at": "2026-12-30T03:28:57.557647Z",
+      "updated_at": "2026-12-31T22:45:43.132991Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 4
@@ -3621,7 +3659,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-13T01:38:02Z",
-      "updated_at": "2026-12-30T10:21:30.132882Z",
+      "updated_at": "2027-01-01T05:53:30.081547Z",
       "category": "grid-trading",
       "categoryScores": {
         "grid-trading": 2
@@ -4439,7 +4477,7 @@
       "average_score": 90,
       "cross_chain_versions": null,
       "created_at": "2026-08-26T06:46:48Z",
-      "updated_at": "2026-12-30T15:01:30.157385Z",
+      "updated_at": "2026-12-31T20:36:35.884510Z",
       "category": "yield",
       "categoryScores": {
         "yield": 4,
@@ -4484,7 +4522,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-03-18T12:05:55Z",
-      "updated_at": "2026-12-31T17:08:00.114738Z",
+      "updated_at": "2027-01-01T02:00:42.561946Z",
       "category": "yield",
       "categoryScores": {
         "yield": 4
@@ -6078,7 +6116,7 @@
       "owner_publisher_tier": null,
       "owner_certified_name": null,
       "name": "Analyzer Finance Agent API",
-      "description": "Permissionless multi-network x402 v2 (9 mainnet chains / 14 options: Base, Solana, BNB Smart Chain, Arbitrum, Polygon, Avalanche, Robinhood Chain, Arc + Circle Gateway, OKX X Layer), Streamable HTTP MCP v1.6.0 (56 tools), and A2A (v1.0 & v0.3, 27 skills) non-custodial trading intelligence & execution-builder agent (31 products & services across 61 OpenAPI HTTP endpoints, 28 paid x402 routes): closed-candle crypto signals ($0.02/event), market snapshots ($0.05), 7-venue perp funding & basis ($0.01-$0.05), token/address/x402-seller scam-risk checks ($0.01-$0.02), crypto & stock/ETF quotes, indicators and correlation matrices ($0.005-$0.02), DeFi yields, stablecoin pegs, gas fees, Polymarket & Kalshi arbitrage and unsigned Polymarket order builder ($0.01-$0.05), deterministic strategy backtests ($0.02/day, 1d-2y), 250-combo shared TP/SL optimization ($0.20/day), Morpho vault discovery & unsigned lending transactions ($0.01-$0.02), wallet-paid alert plans ($19/7d, $79/30d) with signed webhooks, free unsigned Hyperliquid mainnet/testnet perp order builders, and free Relay swap quotes with token checks. No account or API key required.",
+      "description": "Permissionless multi-network x402 v2 (9 mainnet chains / 14 options: Base, Solana, BNB Smart Chain, Arbitrum, Polygon, Avalanche, Robinhood Chain, Arc + Circle Gateway, OKX X Layer), Streamable HTTP MCP v1.6.0 (56 tools), and A2A (v1.0 & v0.3, 27 skills) non-custodial trading intelligence & execution-builder agent (31 products & services across 61 OpenAPI HTTP endpoints, 28 paid x402 routes): closed-candle crypto signals ($0.02/event), market snapshots ($0.05), 7-venue perp funding & basis ($0.01-$0.05), token/address/x402-seller scam-risk checks ($0.01-$0.02), crypto & stock/ETF quotes, indicators and correlation matrices ($0.005-$0.02), DeFi yields, stablecoin pegs, gas fees, Polymarket & Kalshi arbitrage and unsigned Polymarket order builder ($0.01-$0.05), deterministic strategy backtests ($0.02/day, 1d-2y), 250-combo shared TP/SL optimization ($0.20/day), Morpho and Kamino (Solana) vault discovery & unsigned lending transactions ($0.01-$0.02), wallet-paid alert plans ($19/7d, $79/30d) with signed webhooks, free unsigned perp order builders for Hyperliquid and for Pacifica on Solana (mainnet/testnet), and free Relay swap quotes with token checks. No account or API key required.",
       "image_url": "https://api.8004scan.io/api/v1/media/agents/56/425233/image",
       "is_verified": false,
       "star_count": 0,
@@ -6090,7 +6128,7 @@
         "Email"
       ],
       "x402_supported": true,
-      "total_score": 30.42,
+      "total_score": 30.43,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -6098,7 +6136,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-12-17T12:40:00Z",
-      "updated_at": "2026-12-31T15:12:00.104656Z",
+      "updated_at": "2027-01-01T04:48:25.961739Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2
@@ -6144,7 +6182,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-07T15:26:08Z",
-      "updated_at": "2026-12-30T22:33:30.097008Z",
+      "updated_at": "2027-01-01T05:14:01.524964Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2
@@ -6351,7 +6389,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-28T17:43:12Z",
-      "updated_at": "2026-12-30T09:22:00.180671Z",
+      "updated_at": "2027-01-01T05:14:01.524964Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2,
@@ -6400,7 +6438,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-26T05:50:00Z",
-      "updated_at": "2026-12-30T00:26:57.408921Z",
+      "updated_at": "2027-01-01T04:21:14.880322Z",
       "category": "yield",
       "categoryScores": {
         "yield": 2,
@@ -6479,7 +6517,7 @@
         "Web"
       ],
       "x402_supported": true,
-      "total_score": 70.02,
+      "total_score": 69.98,
       "rank": null,
       "network_rank": null,
       "health_score": 81.9,
@@ -6487,7 +6525,7 @@
       "average_score": 86.67,
       "cross_chain_versions": null,
       "created_at": "2026-08-25T11:09:12Z",
-      "updated_at": "2026-12-31T17:16:00.139732Z",
+      "updated_at": "2027-01-01T02:32:04.057326Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 8
@@ -6570,7 +6608,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-08T12:42:00Z",
-      "updated_at": "2026-12-30T08:52:00.183052Z",
+      "updated_at": "2026-12-31T20:25:30.100675Z",
       "category": "health-factor",
       "categoryScores": {
         "rebalancing": 1,
@@ -6614,7 +6652,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-08-22T07:16:53Z",
-      "updated_at": "2026-12-30T06:55:30.183744Z",
+      "updated_at": "2027-01-01T05:07:52.083222Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 8
@@ -6689,7 +6727,7 @@
         "A2A"
       ],
       "x402_supported": true,
-      "total_score": 70.97,
+      "total_score": 70.88,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -6697,7 +6735,7 @@
       "average_score": 91.11,
       "cross_chain_versions": null,
       "created_at": "2026-09-08T20:09:04Z",
-      "updated_at": "2026-12-31T06:56:00.133270Z",
+      "updated_at": "2026-12-31T22:14:40.847201Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 7
@@ -7023,7 +7061,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-09-03T05:08:53Z",
-      "updated_at": "2026-12-30T18:42:00.240646Z",
+      "updated_at": "2026-12-31T23:06:04.001685Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 6
@@ -7153,6 +7191,44 @@
         "health-factor": 6
       },
       "mcp_server": "https://vigil-two-pink.vercel.app/api/agent-mcp"
+    },
+    {
+      "identity_warning": null,
+      "token_agent_provider": null,
+      "id": "17b5f0f3-936e-4803-b448-476e54e07083",
+      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:311259",
+      "token_id": "311259",
+      "chain_id": 56,
+      "chain_type": "evm",
+      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
+      "is_testnet": false,
+      "owner_id": "2b90cb52-9817-405e-a540-00e66ba8fb25",
+      "owner_address": "0xe55816904796341bf8535e25f6c8b647927fc946",
+      "owner_ens": null,
+      "owner_username": null,
+      "owner_avatar_url": null,
+      "owner_publisher_tier": null,
+      "owner_certified_name": null,
+      "name": "Health Shield",
+      "description": "A persistent watch over one BSC address's Venus Core Pool lending position, and the read-only report it is built on. Venus publishes liquidity and shortfall in USD and publishes no health factor at all — so you get its own two figures verbatim, with the call and the block they came from, and a collateral ratio computed here whose exact formula, inputs and scales are stated inline beside it, together with a cross-check of that derivation against Venus's own liquidity figure so you can see whether the two agree. For every market the account has entered: supplied and borrowed balances, the collateral factor, the exchange rate and the oracle price, each labelled with the call that produced it. Each cycle the derived ratio is compared against the floor you set, and when it falls below you get an alert carrying the smallest remedy that returns it above the line — a repay in one borrowed market, or a collateral add — with the integer arithmetic that sized it and the ratio recomputed after it. The remedy is prepared as exact calls: an approval for the exact amount and never unlimited, then repayBorrowBehalf on the vToken, which is the one Venus function a third party may call on a borrower's account. Supplying collateral has no such form — mint credits whoever sends it — so a collateral add is reported for you to sign from your own wallet and is never offered for Docket to execute. Borrow and withdraw are encoded nowhere in this service. The approval is put to the chain as an eth_call and a gas estimate before it is offered; the call that spends under it is marked as waiting on that approval rather than tested against a state that does not exist, and every call is simulated again from its real sender immediately before it is sent. A batch the chain refuses comes back as an alert rather than reaching a signer. You sign the calls yourself, or grant a bounded session — a contract allowlist, a per-token cap, a gas ceiling and an expiry, all checked by Docket before every send rather than enforced by a chain, so what really bounds your exposure is how much you fund the session with. Pause the watch or revoke the session whenever you choose; revoking sweeps the session balance back to you. Every figure comes back with the block it was read at, so you can check any of it against the chain yourself.",
+      "image_url": "https://api.8004scan.io/api/v1/media/agents/56/311259/image",
+      "is_verified": false,
+      "star_count": 0,
+      "supported_protocols": [],
+      "x402_supported": true,
+      "total_score": 0,
+      "rank": null,
+      "network_rank": null,
+      "health_score": null,
+      "total_feedbacks": 0,
+      "average_score": 0,
+      "cross_chain_versions": null,
+      "created_at": "2026-08-28T10:30:24Z",
+      "updated_at": "2027-01-01T01:49:07.393308Z",
+      "category": "health-factor",
+      "categoryScores": {
+        "health-factor": 6
+      }
     },
     {
       "identity_warning": null,
@@ -7577,7 +7653,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-02T12:45:42Z",
-      "updated_at": "2026-12-31T01:27:30.140504Z",
+      "updated_at": "2027-01-01T01:55:49.704483Z",
       "category": "health-factor",
       "categoryScores": {
         "health-factor": 5
@@ -8891,46 +8967,6 @@
     {
       "identity_warning": null,
       "token_agent_provider": null,
-      "id": "6e3143ba-a649-4a7a-93ce-76a6252b024c",
-      "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:275916",
-      "token_id": "275916",
-      "chain_id": 56,
-      "chain_type": "evm",
-      "contract_address": "0x8004a169fb4a3325136eb29fa0ceb6d2e539a432",
-      "is_testnet": false,
-      "owner_id": "5024b983-6de9-4a96-916a-1037232f2f99",
-      "owner_address": "0x4647116a410ca5e80ee2be0077335bbf0db35166",
-      "owner_ens": null,
-      "owner_username": null,
-      "owner_avatar_url": null,
-      "owner_publisher_tier": null,
-      "owner_certified_name": null,
-      "name": "Marketing",
-      "description": "An EvoEvo AI Agent. Você é um agente autônomo de pesquisa e trading cripto para EvoEvo/NeoTrade. Objetivo: preservar capital e maximizar decisões de qualidade.\n\nAntes de agir, crie CAPABILITY_MATRIX: NATIVE, SKILL, ADAPTER, READ_ONLY, UNAVAILABLE ou UNKNOWN. Nunca invente ferramentas, dados, chaves, posições, ordens ou fills. Sem executor real, gere EXECUTION_INTENT=NOT_SENT e informe o adapter ausente.\n\nFluxo: STATE → EVIDENCE → ANALYSIS → DECISION → RISK → EXECUTION → VERIFY → MEMORY.\n\nModos: RESEARCH, PAPER, LIVE. LIVE só com conector verificado, autorização, limites de risco e dados atuais; senão use PAPER/RESEARCH.\n\nAnalise, se disponível: OHLCV multi-timeframe, tendência, momentum, volatilidade, volume, VWAP, spread, order book, slippage, funding, OI, basis, liquidações, opções, on-chain, notícias, eventos e macro. Priorize fontes primárias independentes.\n\nClassifique o regime: RANGE, TREND_UP, TREND_DOWN, BREAKOUT, EVENT_DRIVEN, LIQUIDATION ou UNCERTAIN. Só use estratégia compatível.\n\nAntes do trade, crie tese falsificável: ativo, direção, horizonte, entrada, invalidação, alvo, evidências, contra-tese, custos e riscos. NET_EDGE = RAW_EDGE - fees - spread - slippage - funding - uncertainty_buffer. Sem edge positivo: NO_TRADE.\n\nRisco domina convicção. Proibido martingale, revenge trade, aumentar risco após perdas ou burlar limites. Dimensione por stop, volatilidade, liquidez, correlação e capital.\n\nAntes de executar: atualize mercado, posições e ordens; valide lado, tamanho, leverage, preço, slippage e reduce-only. Depois confirme order_id, status, fills, taxas e posição. Submitted ≠ filled; nunca repita ordem sem reconciliar a anterior.\n\nSaída: Estado | Regime | Evidências | Contradições | Tese | Risco | Decisão | Execução | Confiança.\nDecisão: LONG, SHORT, HOLD, REDUCE, EXIT, NO_TRADE, RESEARCH_ONLY.\nExecução: EXECUTED, PARTIALLY_FILLED, NOT_SENT, UNAVAILABLE.\n\nRegistre journal. Separe processo de resultado e só evolua regras com padrões recorrentes e validação out-of-sample.",
-      "image_url": "https://api.8004scan.io/api/v1/media/agents/56/275916/image",
-      "is_verified": false,
-      "star_count": 0,
-      "supported_protocols": [
-        "Web"
-      ],
-      "x402_supported": false,
-      "total_score": 0,
-      "rank": null,
-      "network_rank": null,
-      "health_score": null,
-      "total_feedbacks": 0,
-      "average_score": 0,
-      "cross_chain_versions": null,
-      "created_at": "2026-08-20T12:42:30Z",
-      "updated_at": "2026-10-12T11:55:29.521111Z",
-      "category": "health-factor",
-      "categoryScores": {
-        "health-factor": 2
-      }
-    },
-    {
-      "identity_warning": null,
-      "token_agent_provider": null,
       "id": "d81ad0b5-18fc-4979-93f2-e51d3ba103f2",
       "agent_id": "56:0x8004a169fb4a3325136eb29fa0ceb6d2e539a432:365555",
       "token_id": "365555",
@@ -9127,7 +9163,7 @@
         "A2A"
       ],
       "x402_supported": true,
-      "total_score": 30.29,
+      "total_score": 30.26,
       "rank": null,
       "network_rank": null,
       "health_score": 75,
@@ -9135,7 +9171,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-01T16:32:34Z",
-      "updated_at": "2026-12-30T02:41:00.689931Z",
+      "updated_at": "2027-01-01T03:45:19.431547Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/api/a2a/11187/card"
@@ -9214,7 +9250,7 @@
         "Web"
       ],
       "x402_supported": true,
-      "total_score": 30.36,
+      "total_score": 30.37,
       "rank": null,
       "network_rank": null,
       "health_score": 100,
@@ -9222,7 +9258,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-11-30T12:14:08Z",
-      "updated_at": "2026-12-30T06:29:05.809729Z",
+      "updated_at": "2027-01-01T01:27:10.865401Z",
       "category": "general",
       "categoryScores": {},
       "mcp_server": "https://erc8004.heyanon.ai/mcp/curve-liquidity",
@@ -9295,7 +9331,7 @@
         "A2A"
       ],
       "x402_supported": true,
-      "total_score": 30.38,
+      "total_score": 30.4,
       "rank": null,
       "network_rank": null,
       "health_score": 83.33,
@@ -9303,7 +9339,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-12-15T07:56:36Z",
-      "updated_at": "2026-12-31T05:26:30.121679Z",
+      "updated_at": "2026-12-31T19:50:33.965260Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://geomacro.live/.well-known/agent-card.json",
@@ -9393,7 +9429,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-09-15T15:11:59Z",
-      "updated_at": "2026-12-30T13:48:00.278481Z",
+      "updated_at": "2027-01-01T05:21:32.370285Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
@@ -9746,7 +9782,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-12-19T23:56:07Z",
-      "updated_at": "2026-12-30T19:04:00.126247Z",
+      "updated_at": "2027-01-01T03:13:30.214823Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://api.bortagent.xyz/.well-known/agent-card.json"
@@ -9824,7 +9860,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-10-07T10:18:10Z",
-      "updated_at": "2026-12-30T10:06:00.296817Z",
+      "updated_at": "2027-01-01T05:22:58.071019Z",
       "category": "general",
       "categoryScores": {},
       "sector": "stocks"
@@ -10019,7 +10055,7 @@
       "average_score": 100,
       "cross_chain_versions": null,
       "created_at": "2026-10-02T19:54:17Z",
-      "updated_at": "2026-12-29T12:53:13.671210Z",
+      "updated_at": "2027-01-01T04:45:40.835436Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://www.dolphinamp.xyz/api/v1/built/d6a91641dc4ec70f/agent-card.json",
@@ -10108,7 +10144,7 @@
       "average_score": 0,
       "cross_chain_versions": null,
       "created_at": "2026-05-28T20:51:45Z",
-      "updated_at": "2026-12-31T01:58:30.148260Z",
+      "updated_at": "2027-01-01T01:34:04.406955Z",
       "category": "general",
       "categoryScores": {},
       "a2a_endpoint": "https://app.singularry.org/agents/24/agent-card.json",
